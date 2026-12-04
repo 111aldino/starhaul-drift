@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STARHAUL DRIFT — Veyra Reach Survey</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #02050d; color: #dff6ff; font-family: system-ui, sans-serif; }
+  body { display: flex; flex-direction: column; align-items: center; min-height: 100vh; }
+  header { text-align: center; padding: 10px 12px 4px; }
+  h1 { margin: 0; font-size: 22px; letter-spacing: 3px; color: #8be9ff; }
+  p.sub { margin: 3px 0 8px; font-size: 13px; color: #9fc6e8; }
+  canvas { width: min(1280px, 98vw); height: auto; border: 1px solid #2b6ea8; border-radius: 8px; background: #040812; box-shadow: 0 0 32px rgba(56,200,232,0.25); }
+  .controls { font-size: 13px; color: #bfe9ff; padding: 8px 12px 14px; text-align: center; }
+  .controls b { color: #ffe9a8; }
+</style>
+</head>
+<body>
+<header>
+  <h1>STARHAUL DRIFT</h1>
+  <p class="sub">Fly the survey ship <b>Meridian</b>. Chart 5 discoveries in Veyra Reach before Sol 6 ends.</p>
+</header>
+<canvas id="game" width="1280" height="720"></canvas>
+<div class="controls">
+  <b>WASD / Arrow keys</b> thrust &amp; drift &nbsp;·&nbsp; <b>SPACE / Click</b> pulse scan &nbsp;·&nbsp;
+  Enter a planet's orbit ring to survey it &nbsp;·&nbsp; Return to the <b>Home Beacon</b> to refuel &amp; bank samples &nbsp;·&nbsp; <b>R</b> restart
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
